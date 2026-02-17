@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: shipman-agent-crewing
+    env: static
+    staticPublishPath: .
+    autoDeploy: true
